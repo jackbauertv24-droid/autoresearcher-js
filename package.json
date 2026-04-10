@@ -1,0 +1,31 @@
+{
+  "name": "autoresearcher-js",
+  "version": "1.0.0",
+  "description": "Automating scientific workflows with AI - Node.js port",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "autoresearcher": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js"
+  },
+  "keywords": [
+    "ai",
+    "research",
+    "literature-review",
+    "scientific",
+    "automation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "dotenv": "^16.4.5",
+    "jaro-winkler": "^0.2.8",
+    "openai": "^4.52.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
